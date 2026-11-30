@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="gf58fab39" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbc7d4"/><stop offset="1" stop-color="#9796f0"/>
+    </linearGradient>
+    <radialGradient id="rf58fab39" cx=".3" cy=".25" r=".9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#gf58fab39)"/>
+  <rect width="640" height="420" fill="url(#rf58fab39)"/>
+  <circle cx="86" cy="86" r="54" fill="#ffffff" opacity=".12"/>
+  <circle cx="640" cy="150" r="96" fill="#ffffff" opacity=".10"/>
+  <circle cx="-20" cy="420" r="110" fill="#000000" opacity=".08"/>
+  <text x="640" y="120" text-anchor="middle" font-family="Segoe UI Emoji, Segoe UI, Apple Color Emoji, sans-serif" font-size="142" opacity=".96">☕</text>
+  <text x="640" y="{(420 * 0.60)}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="48" fill="#ffffff" font-weight="700">Café gourmet</text>
+  <text x="320" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="rgba(255,255,255,.92)" font-weight="600" letter-spacing="1.5">BOISSON</text>
+</svg>

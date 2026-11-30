@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Salade de poulpe">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b8a3e"/>
+      <stop offset="100%" stop-color="#b2f2bb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#g)"/>
+  <rect width="640" height="480" fill="url(#glow)"/>
+  <circle cx="320" cy="205" r="132" fill="#ffffff" opacity=".16"/>
+  <circle cx="320" cy="205" r="112" fill="#ffffff" opacity=".92"/>
+  <text x="320" y="248" font-size="120" text-anchor="middle">🥗</text>
+  <text x="320" y="404" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">Salade de poulpe</text>
+</svg>
